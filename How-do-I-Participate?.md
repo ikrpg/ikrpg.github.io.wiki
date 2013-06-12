@@ -7,4 +7,4 @@ After authenticating through your logged in github account, prose.io presents yo
 
 Rather than taking immediate effect, your changes will now appear as a [pull request](https://github.com/ikrpg/ikrpg.github.io/pulls) in this github repository. An admin or moderator will then check your requested change and apply, adjust or reject it. Since we appreciate each contribution, we will most likely apply your change. After the change is applied, it might take up to 10 minutes until it is reflected on the page. This is due to technical reasons.
 
-Of course you can always fork this repository in git and submit pull requests.
+Advanced users may of course just fork this repository and submit pull requests the usual way.

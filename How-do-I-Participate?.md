@@ -1,3 +1,6 @@
+**BEWARE: This is very outdated! Contributing to IKRPG does not work like this anymore! I will change the description accordingly soon!**
+
+
 Everybody who wants to help in providing a reference to the Iron Kingdoms Role Playing Game (IKRPG) is welcome to contribute to the [Inofficial IKRPG Wiki](http://ikrpg.github.io) that is hosted in this repository. In order to participate, he/she just needs an account on [github](https://github.com), some basic understanding of HTML, and some leisure time.
 
 ## Contributing content
